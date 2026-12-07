@@ -47,7 +47,7 @@ Si instalaste la versión de noviembre (carpeta `gestor-listo-for-woocommerce`),
 
 ## Gestor Listo Pro: tu gestor importa el trimestre y deja de teclear facturas
 
-- Archivos de importación para a3 (SUENLACE.DAT), ContaPlus, Sage 50 y ContaSol.
+- Archivos de importación para a3 (SUENLACE.DAT), ContaPlus (en beta), Sage 50 y ContaSol.
 - Tus cuentas contables, como las usa tu gestor.
 - Envío automático a tu gestor cada trimestre.
 - Solo lo nuevo, si algo cambia después de enviarlo.
