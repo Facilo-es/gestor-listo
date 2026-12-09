@@ -5,7 +5,7 @@ Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 9.0
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ Hand your gestor the quarter's WooCommerce invoices in one click: the sales invo
 
 Every three months a shop in Spain has to pass its sales to its gestor (accountant). When that means a pile of PDFs, someone types them in by hand, and you pay for that time, or you get last-minute questions.
 
-With Gestor Listo you pick the quarter, see what's missing, and download one package with everything your gestor needs. Your WooCommerce invoices stay exactly as they are: the plugin only reads them.
+With Gestor Listo you pick the quarter, see what's missing, and download one package with everything your gestor needs. It reads the invoices made by PDF Invoices & Packing Slips for WooCommerce or by WebToffee's PDF invoice plugin, and they stay exactly as they are: the plugin only reads them.
 
 = What you get for free =
 
@@ -28,15 +28,21 @@ With Gestor Listo you pick the quarter, see what's missing, and download one pac
 
 No sign-up, no order limits, and your shop isn't connected to anyone. Your data stays in your shop.
 
+More about this plugin, in Spanish, on the [Facilo website](https://facilo.es/proyectos/gestor-listo/).
+
 = Which shops it's for =
 
 WooCommerce shops in Spain that create their invoices with PDF Invoices & Packing Slips for WooCommerce or with WebToffee's invoice plugin. If you use another invoice plugin, you can tell Gestor Listo where it keeps the invoice number.
 
 = Gestor Listo Pro =
 
-Your gestor imports the quarter and stops typing invoices. Pro adds:
+With Pro, your gestor loads your whole quarter into their accounting program in one go, instead of typing in every invoice, and it reaches them on its own each quarter.
 
-* Import files for a3 (SUENLACE.DAT), ContaPlus, Sage 50 and ContaSol.
+Get Pro, or start the 14-day trial with no card, from the Pro tab in WooCommerce > Gestor Listo or on the [Gestor Listo page](https://facilo.es/proyectos/gestor-listo/).
+
+What Pro adds:
+
+* Import files for a3 (SUENLACE.DAT), ContaPlus (beta), Sage 50 and ContaSol.
 * Your own ledger accounts, the way your gestor uses them.
 * Automatic delivery to your gestor every quarter.
 * Only what's new, if something changes after you've sent the quarter.
@@ -101,6 +107,9 @@ Try the CSV or the Excel book. Many programs can import them.
 5. Pro: files for your gestor's accounting program
 
 == Changelog ==
+
+= 1.0.1 =
+* The Pro tab shows Gestor Listo Pro again, with a link to get it or start the free trial. Nothing in Free is locked.
 
 = 1.0.0 =
 * First release.

@@ -454,7 +454,9 @@ final class Admin {
 		echo '<li>' . esc_html__( 'Automatic sending every quarter', 'facilo-gestor-listo' ) . '</li>';
 		echo '<li>' . esc_html__( 'Only what\'s new, if something changes later', 'facilo-gestor-listo' ) . '</li>';
 		echo '<li>' . esc_html__( 'The figures for your modelos 303, 349, 369, 347 and 390, already added up', 'facilo-gestor-listo' ) . '</li></ul>';
+		echo '<p><b>' . esc_html__( 'Try it for 14 days with no card. If your gestor can\'t import it, you don\'t pay.', 'facilo-gestor-listo' ) . '</b></p>';
 		echo '<p class="precios">' . esc_html__( '€59 a year for one shop · €149 a year for five shops. VAT not included.', 'facilo-gestor-listo' ) . '</p>';
+		echo '<p><a class="btn" href="' . esc_url( apply_filters( 'gestlisto_checkout_url', 'https://checkout.freemius.com/plugin/44830/plan/79005/?trial=free' ) ) . '">' . esc_html__( 'Try 14 days free', 'facilo-gestor-listo' ) . '</a></p>';
 		echo '<p class="nota">' . esc_html__( 'a3, ContaPlus, Sage 50 and ContaSol are trademarks of their owners. Gestor Listo is not affiliated with them.', 'facilo-gestor-listo' ) . '</p></section></div>';
 	}
 

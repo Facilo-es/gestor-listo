@@ -53,7 +53,9 @@ Si instalaste la versión de noviembre (carpeta `gestor-listo-for-woocommerce`),
 - Solo lo nuevo, si algo cambia después de enviarlo.
 - Las cifras de tus modelos: el 303 cada trimestre, el 349 de ventas a la UE, el 369 de OSS, y el 347 y el 390 del año. Cubren solo tus ventas, y tu gestor las revisa y las presenta.
 
-**Gestor Listo Pro: muy pronto.**
+Con Pro, tu gestor carga el trimestre entero en su programa de contabilidad de una vez, en lugar de teclear factura a factura, y le llega solo cada trimestre.
+
+**[Consigue Pro](https://checkout.freemius.com/plugin/44830/plan/79005/?language=auto)**, desde 59 € al año más IVA, o [pruébalo 14 días sin tarjeta](https://checkout.freemius.com/plugin/44830/plan/79005/?trial=free). También desde la pestaña **Pro** en **WooCommerce → Gestor Listo**. Más detalles en [facilo.es](https://facilo.es/proyectos/gestor-listo/).
 
 Los archivos de Pro siguen el formato que publica cada programa y tienen pruebas automáticas. Todavía no los ha importado un gestor en su propio programa.
 
