@@ -55,7 +55,7 @@ Si instalaste la versión de noviembre (carpeta `gestor-listo-for-woocommerce`),
 
 Con Pro, tu gestor carga el trimestre entero en su programa de contabilidad de una vez, en lugar de teclear factura a factura, y le llega solo cada trimestre.
 
-**[Consigue Pro](https://checkout.freemius.com/plugin/44830/plan/79005/?language=auto)**, desde 59 € al año más IVA, o [pruébalo 14 días sin tarjeta](https://checkout.freemius.com/plugin/44830/plan/79005/?trial=free). También desde la pestaña **Pro** en **WooCommerce → Gestor Listo**. Más detalles en [facilo.es](https://facilo.es/proyectos/gestor-listo/).
+**[Consigue Pro](https://checkout.freemius.com/plugin/44830/plan/79005/?language=auto)**: 59 € al año para una tienda o 149 € al año para cinco, más IVA, o [pruébalo 14 días sin tarjeta](https://checkout.freemius.com/plugin/44830/plan/79005/?trial=free). 14 días de devolución. También desde la pestaña **Pro** en **WooCommerce → Gestor Listo**. Más detalles en [facilo.es](https://facilo.es/proyectos/gestor-listo/).
 
 Los archivos de Pro siguen el formato que publica cada programa y tienen pruebas automáticas. Todavía no los ha importado un gestor en su propio programa.
 
