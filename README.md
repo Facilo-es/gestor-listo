@@ -39,7 +39,7 @@ Sin registro, sin límite de pedidos y sin conectar tu tienda con nadie: tus dat
 
 ## Instalación
 
-1. Descarga el zip de **[WordPress.org](https://wordpress.org/plugins/facilo-gestor-listo/)** o **[facilo-gestor-listo.zip](https://github.com/Facilo-es/gestor-listo/releases/latest/download/facilo-gestor-listo.zip)** de aquí. Desde WordPress.org se ve en inglés hasta que allí se revise su traducción al español; el zip de aquí ya viene en español.
+1. Descarga el zip de **[WordPress.org](https://wordpress.org/plugins/facilo-gestor-listo/)** o **[facilo-gestor-listo.zip](https://github.com/Facilo-es/gestor-listo/releases/latest/download/facilo-gestor-listo.zip)** de aquí. Los dos vienen en español.
 2. En WordPress, ve a **Plugins → Añadir nuevo → Subir plugin**, elige el zip y actívalo. Necesitas WooCommerce activo.
 3. Ve a **WooCommerce → Gestor Listo** y sigue los tres pasos de configuración.
 

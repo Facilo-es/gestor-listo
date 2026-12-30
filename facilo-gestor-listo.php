@@ -1,8 +1,9 @@
 <?php
 /**
  * Plugin Name:       Facilo Gestor Listo for WooCommerce
+ * Plugin URI:        https://facilo.es/proyectos/gestor-listo/
  * Description:       Hand your gestor the quarter's sales in one click: invoice book, VAT summary and a ZIP with every invoice.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -16,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'GESTLISTO_VERSION', '1.0.1' );
+define( 'GESTLISTO_VERSION', '1.0.2' );
 define( 'GESTLISTO_FILE', __FILE__ );
 define( 'GESTLISTO_DIR', plugin_dir_path( __FILE__ ) );
 

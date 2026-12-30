@@ -5,7 +5,7 @@ Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 9.0
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -107,6 +107,9 @@ Try the CSV or the Excel book. Many programs can import them.
 5. Pro: files for your gestor's accounting program
 
 == Changelog ==
+
+= 1.0.2 =
+* Fixed: when the general deadline falls on a Saturday or Sunday, the quarter screen now shows the Monday after it, as in the Spanish Tax Agency's calendar. For the 4th quarter of 2026 that's 1 February 2027; earlier versions said 30 January.
 
 = 1.0.1 =
 * The Pro tab shows Gestor Listo Pro again, with a link to get it or start the free trial. Nothing in Free is locked.

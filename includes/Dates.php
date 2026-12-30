@@ -68,19 +68,21 @@ final class Dates {
 	}
 
 	/**
-	 * The general deadline, article 71.4 of the VAT regulation.
+	 * The general deadline, article 71.4 of the VAT regulation. On a weekend it moves to Monday, as in the Tax Agency's calendar.
 	 *
 	 * @param int $year Year.
 	 * @param int $q    Quarter.
 	 * @return string
 	 */
 	public static function deadline( $year, $q ) {
-		return array(
+		$date = array(
 			1 => "$year-04-20",
 			"$year-07-20",
 			"$year-10-20",
 			( $year + 1 ) . '-01-30',
 		)[ $q ];
+		$day  = (int) gmdate( 'N', strtotime( $date . ' 12:00:00 UTC' ) );
+		return $day > 5 ? self::add( $date, 8 - $day ) : $date;
 	}
 
 	/**
